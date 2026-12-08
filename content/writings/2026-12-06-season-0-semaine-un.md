@@ -10,6 +10,6 @@ I have been tracking how I study for the last 3 years and I managed to find some
 <span class="marginnote">From Forest and YPT, <em>Number of hours spent versus months</em></span>
 ![Monthly Tracking](/img/blogs/monthly_tracking.png)
 
-Looking back at three years of studying, I realised that my struggle was never with the ability to work hard. It was with the ability to work consistently. I had mastered the art of beginning again, but not yet the art of continuing. Intensity might reveal the potential but consistency determines how much of the potential becomes reality.
+Looking back at three years of studying, I realised that my struggle was never with the ability to work hard. It was with the ability to work consistently. I had mastered the art of beginning again, but not yet the art of continuing. Intensity might reveal the potential but consistency determines how much of the potential becomes reality. 
 
-Going forward, I will be focussing more on showing up every single day rather than the intensity 
+Just a side note, I don't usually track the time I spend at school or doing school work. I want to track only things which I do apart from school since they are the only deep work sessions. In addition to that, being honest with myself is the first part of tracking all this because at the end of the day, I am not someone who is consistent, I aspire to be one. It doesn't mean, I will always be doing it no matter what but I will try to do it everyday. There are days, I will be laying low, I won't be particularly proud of those days but its a constant work in progress. I am no way near who I want to become but I am putting in the work to become a better person. 
